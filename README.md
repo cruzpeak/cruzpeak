@@ -1,6 +1,6 @@
 ### Hi, I'm Juan Cruz Plaza 👋
 
-Software engineer and founder. Under **CruzPeak** I design, build and run web products end to end, from the Postgres schema to the UI to the payments, working with a team of AI agents that follows a written, repeatable process. *CruzPeak is about getting to the top. / CruzPeak se trata de llegar a lo más alto.*
+Software engineer and founder. Under **CruzPeak** I design, build and run web products end to end, from the Postgres schema to the UI to the payments, working with a team of AI agents that follows a written, repeatable process.
 
 Most of my code lives in private repositories, so here is what it builds.
 
