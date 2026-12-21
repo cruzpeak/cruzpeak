@@ -9,6 +9,7 @@ Most of my code lives in private repositories, so here is what it builds.
 - **[Sanistay](https://www.sanistay.es)** · my own product. A mid-term housing marketplace for verified healthcare professionals in Spain: search near hospitals, bookings, identity verification, Stripe Connect host payouts, realtime messaging, in ES/EN/FR/DE.
 - **[Patán](https://patanbardetapas.com)** · client. Site and live reservation system for a tapas bar in Rosario, Argentina: booking wizard, self-service cancellation, email reminders and an owner dashboard.
 - **[Sándwiches Monreal](https://monreal-sandwiches.vercel.app)** · client. Mobile-first menu and ordering site for a sandwich shop in Rosario: per-store prices, a tray builder and WhatsApp orders, with the menu edited by the owner in Sanity.
+- **[Julieta Benedetti](https://www.julietabenedetti.com)** · client. Bilingual (ES/EN) portfolio site for a beauty education and training consultant based in Madrid.
 
 #### How I build with agents
 
